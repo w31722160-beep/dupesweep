@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupesweep"
+version = "0.1.0"
+description = "Fast, read-only duplicate file finder"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dupesweep = "dupesweep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
